@@ -1,0 +1,1 @@
+Version Control helps us track our changes. For me it helps when I or someone in my team makes a blunder in the code because of version control we have no worries that our whole system would collapse we would just access the previous version or delete the mutated branch, Our whole system be safe and secure because of version control.
